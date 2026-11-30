@@ -1,0 +1,13 @@
+{
+    "best_params": {
+        "C": 500,
+        "class_weight": null
+    },
+    "validation_macro_f1": 0.8387226807798633,
+    "accuracy": 0.872624912033779,
+    "precision_macro": 0.8732617665088004,
+    "recall_macro": 0.7982748537764628,
+    "f1_macro": 0.8200996152852684,
+    "train_time_minutes": 0.24959318666660693,
+    "pred_time_seconds": 0.0021616000012727454
+}
