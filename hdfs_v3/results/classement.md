@@ -5,4 +5,5 @@
 | 3 | Oumnia | Decision Tree | 0.821 | 0.834 | 0.827 | Sys_deadDN (0.54) | 0.0043 |
 | 4 | Oumnia | Logistic Regression | 0.873 | 0.798 | 0.820 | Sys_deadDN (0.51) | 0.1801 |
 | 5 | Assia | PCA par type | 0.809 | 0.775 | 0.788 | Sys_deadDN (0.44) | 0.003 |
-| 6 | Oumnia | Invariant Mining | 0.718 | 0.804 | 0.724 | Data_lossMeta (0.38) | 0.9565 |
+| 6 | Rida | GNN | 0.802 | 0.805 | 0.787 | Sys_deadDN (0.47) | 97 |
+| 7 | Oumnia | Invariant Mining | 0.718 | 0.804 | 0.724 | Data_lossMeta (0.38) | 0.9565 |
