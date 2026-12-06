@@ -15,6 +15,9 @@ __pycache__/
 .ipynb_checkpoints/
 *.idea
 
+.idea/
+**/.idea/
+
 # Modèles entraînés
 *.pt
 *.pkl
